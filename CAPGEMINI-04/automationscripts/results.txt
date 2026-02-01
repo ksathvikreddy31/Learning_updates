@@ -1,0 +1,7 @@
+--- File Management Report for: C:\Users\ksath\OneDrive\Desktop\CAPGEMINI-04\automationscripts\file-data ---
+Moved: BATCH-08(NEW UPDATED RESEARCH PAPER).docx -> Documents/
+Moved: BATCH-08(NEW UPDATED RESEARCH PAPER).pdf -> Documents/
+Moved: mountain.jpg -> Images/
+Total files organized: 3
+Cleaned up text too
+

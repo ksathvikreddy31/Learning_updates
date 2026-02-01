@@ -1,0 +1,19 @@
+Total Storage: 419 GB
+Used Storage: 197 GB
+Free Storage: 221 GB
+
+File renamed successfully from data.txt to new_data.txt
+Cleanup completed. 0 temp files removed.
+
+Password: Sathvik@123 | Strength: Very Strong
+Pinged servers: ['8.8.1.7', 'google.com', 'yahoo.com']
+Disc Usage
+Total Storage: 419 GB
+Used Storage: 197 GB
+Free Storage: 221 GB
+CPU Usage : 9.6% 
+Memory Usage
+memory total : 15 
+memory used 12
+memory free 12
+memory percent 79.1
